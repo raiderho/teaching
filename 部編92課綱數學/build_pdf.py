@@ -130,7 +130,7 @@ def read_book(book, styles):
 
 def build(book, styles):
     PDF_DIR.mkdir(exist_ok=True)
-    file = PDF_DIR / f"第{book}冊・詳解.pdf"
+    file = PDF_DIR / f"國中數學課本{book}詳解.pdf"
     story, sections, exercises = read_book(book, styles)
     document = SolutionDocument(
         str(file), pagesize=A4, title=f"部編92課綱數學 第{book}冊詳解",
