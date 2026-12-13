@@ -15,7 +15,7 @@ from reportlab.platypus import Paragraph, SimpleDocTemplate
 
 ROOT = Path(__file__).resolve().parent
 PDF_DIR = ROOT / "build"
-BOOK_DIR = ROOT / "solutions"
+BOOK_DIR = ROOT / "textbook_solutions"
 INK = colors.HexColor("#182938")
 ACCENT = colors.HexColor("#0D6566")
 MUTED = colors.HexColor("#4D6370")
@@ -133,7 +133,7 @@ def build(book, styles):
     file = PDF_DIR / f"國中數學課本{book}詳解.pdf"
     story, sections, exercises = read_book(book, styles)
     document = SolutionDocument(
-        str(file), pagesize=A4, title=f"部編92課綱數學 第{book}冊詳解",
+        str(file), pagesize=A4, title=f"部編92課綱國中數學 第{book}冊詳解",
         author="個人教學素材", subject="國中數學詳解",
         leftMargin=49, rightMargin=49, topMargin=55, bottomMargin=52,
     )
@@ -143,7 +143,7 @@ def build(book, styles):
         canvas.saveState()
         canvas.setFont(FONT, 9)
         canvas.setFillColor(MUTED)
-        canvas.drawString(doc.leftMargin, height - 33, "個人教學素材  /  部編92課綱數學")
+        canvas.drawString(doc.leftMargin, height - 33, "個人教學素材  /  部編92課綱國中數學")
         canvas.drawRightString(width - doc.rightMargin, height - 33, f"第 {book} 冊")
         canvas.setStrokeColor(RULE)
         canvas.line(doc.leftMargin, height - 40, width - doc.rightMargin, height - 40)
