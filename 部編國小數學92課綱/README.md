@@ -2,7 +2,7 @@
 
 課本詳解採用 GPT-6.2 Sol 編寫，推理強度設定為 xhigh。
 
-依部編92課綱國小數學課本的原書單元、題號及印刷頁碼查找。每冊另編一份 PDF，編製範圍為課本。需要自行觀察或量測的題目附判讀方式或示例。
+每冊課本各有一份詳解 PDF。可按原書小節、對應例題或練習題號及印刷頁碼查找。需自行觀察或量測的題目附判讀方法或示例，原掃描缺少必要附件時會標記「缺」。
 
 | 冊別 | 課本詳解 |
 | --- | --- |
@@ -14,9 +14,11 @@
 | 第 6 冊 | [國小數學課本6詳解.pdf](build/國小數學課本6詳解.pdf) |
 | 第 7 冊 | [國小數學課本7詳解.pdf](build/國小數學課本7詳解.pdf) |
 | 第 8 冊 | [國小數學課本8詳解.pdf](build/國小數學課本8詳解.pdf) |
-
-第 9 至第 12 冊編製中。
+| 第 9 冊 | [國小數學課本9詳解.pdf](build/國小數學課本9詳解.pdf) |
+| 第 10 冊 | [國小數學課本10詳解.pdf](build/國小數學課本10詳解.pdf) |
+| 第 11 冊 | [國小數學課本11詳解.pdf](build/國小數學課本11詳解.pdf) |
+| 第 12 冊 | [國小數學課本12詳解.pdf](build/國小數學課本12詳解.pdf) |
 
 ## 重新產生 PDF
 
-原稿按冊存放於 [textbook_solutions](textbook_solutions/)。在本目錄使用已安裝 ReportLab 的 Python 執行 `python build_pdf.py 1 2 3 4 5 6 7 8`，PDF 會輸出到 `build/`。
+原稿按冊存放於 [textbook_solutions](textbook_solutions/)。在本目錄使用已安裝 ReportLab 的 Python 執行 `python build_pdf.py`，即可將全 12 冊輸出到 `build/`。指定冊別可用 `python build_pdf.py 1`。
