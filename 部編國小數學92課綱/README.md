@@ -12,9 +12,11 @@
 | 第 4 冊 | [國小數學課本4詳解.pdf](build/國小數學課本4詳解.pdf) |
 | 第 5 冊 | [國小數學課本5詳解.pdf](build/國小數學課本5詳解.pdf) |
 | 第 6 冊 | [國小數學課本6詳解.pdf](build/國小數學課本6詳解.pdf) |
+| 第 7 冊 | [國小數學課本7詳解.pdf](build/國小數學課本7詳解.pdf) |
+| 第 8 冊 | [國小數學課本8詳解.pdf](build/國小數學課本8詳解.pdf) |
 
-第 7 至第 12 冊編製中。
+第 9 至第 12 冊編製中。
 
 ## 重新產生 PDF
 
-原稿按冊存放於 [textbook_solutions](textbook_solutions/)。在本目錄使用已安裝 ReportLab 的 Python 執行 `python build_pdf.py 1 2 3 4 5 6`，PDF 會輸出到 `build/`。
+原稿按冊存放於 [textbook_solutions](textbook_solutions/)。在本目錄使用已安裝 ReportLab 的 Python 執行 `python build_pdf.py 1 2 3 4 5 6 7 8`，PDF 會輸出到 `build/`。
