@@ -213,9 +213,9 @@ def calculation_question(pdf, question, number, top, bottom):
 def create_exam(data, output):
     pdf = canvas.Canvas(str(output), pagesize=A4, pageCompression=1)
     pdf.setTitle(TITLE + " 考卷")
-    pdf.setSubject("120 分鐘，填充題 60 分，計算題 40 分")
+    pdf.setSubject("100 分鐘，填充題 60 分，計算題 40 分")
     pages = 2 + len(data["calc"])
-    top = header(pdf, TITLE, "", "進階選考｜偏難至很難｜含92課綱延伸｜120 分鐘｜100 分")
+    top = header(pdf, TITLE, "", "進階選考｜以部編92課綱為主｜含延伸內容｜100 分鐘｜100 分")
     label(pdf, "班級", MARGIN, top - 12)
     rule(pdf, MARGIN + 31, top - 14, MARGIN + 93, INK)
     label(pdf, "座號", MARGIN + 110, top - 12)
@@ -300,7 +300,7 @@ def create_solutions(data, output):
     for page, (start, end) in enumerate(groups, 1):
         if page == 1:
             top = header(pdf, TITLE + " 參考詳解", "",
-                         "教師參考詳解｜偏難至很難｜含92課綱延伸｜滿分 100 分")
+                         "教師參考詳解｜以部編92課綱為主｜含延伸內容｜100 分鐘｜100 分")
             label(pdf, "一、填充題（共 60 分）", MARGIN, top - 15, 14, True)
             top = paragraph(pdf, "每題一個答案，各 4 分。[[⇔]] 表示等價，逗號分隔同時成立的條件。",
                             MARGIN, top - 25, INNER, 10.5, 16, color=SECONDARY) - 8
@@ -382,7 +382,7 @@ def write_review(data, show_solutions=False):
     lines = [
         "# " + title + ("參考詳解" if show_solutions else ""),
         "",
-        "**偏難至很難，含部編92課綱延伸內容。** 120 分鐘，滿分 100 分。",
+        "**以部編92課綱為主，含延伸內容。** 100 分鐘，滿分 100 分。",
         "",
         "## 一、填充題（15 題，每題 4 分，共 60 分）",
         "",
